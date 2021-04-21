@@ -1,12 +1,10 @@
 # Login
-`remind----me/login`
+`/login`
 
 
 # Signup 
-`remind----me/signup`
+`/signup`
 
 
-# Home 
-`remind----me/home`
 
 
