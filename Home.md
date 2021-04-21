@@ -5,7 +5,7 @@
 Instagram_Clone is a Instagram Clone.....
 
 
-# [Feature List](https://github.com/JSchutza/)
+# [Feature List](https://github.com/JSchutza/Instagram_Clone/wiki/MVP-Feature-List)
 
   * Features for the minimum viable product include:
     - Hosting on Heroku
@@ -14,7 +14,7 @@ Instagram_Clone is a Instagram Clone.....
 
 
 
-# [User Stories and Acceptance Criteria](https://github.com/JSchutza/)
+# [User Stories and Acceptance Criteria](https://github.com/JSchutza/Instagram_Clone/wiki/User-Stories)
   * List of user stories for each feature and their respective acceptance criteria.
 
 
@@ -22,9 +22,9 @@ Instagram_Clone is a Instagram Clone.....
   * Schema here
 
 
-# [API Documentation](https://github.com/JSchutza/)
+# [API Documentation](https://github.com/JSchutza/Instagram_Clone/wiki/API-Documentation)
   * API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend.
 
 
-# [Frontend Routes](https://github.com/JSchutza/)
+# [Frontend Routes](https://github.com/JSchutza/Instagram_Clone/wiki/Frontend-Routes)
   * Routes that return an HTML page that the user can interact with.
