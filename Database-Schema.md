@@ -15,37 +15,42 @@
 
 
 
-# Notebooks
+# Posts
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
-| id             | int.          | not null, primary key |
-| name           | varchar(100)  | not null              |
-| description    | varchar(255)  | allowNull: true       |
-| notebook_owner | int           | not null, FK          |
+|                |               |                       |
+|                |               |                       |
 
 
 -----------------------------------------------------------
 
 
-# Notes
+# Likes
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-| due_date       | date          | allowNull: true       |
-| title          | string(100)   | not null              |
-| content        | text          | allowNull: true       |
-|notebook_id     | int           | not null, FK          |
+|                |               |                       |
+|                |               |                       |
+|                |               |                       |
 
 -----------------------------------------------------------
 
 
-# Tags
+# Comments
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-| name           | string(100)   | not null, unique      |                         
-| creator_id     | int           | not null, FK          |
-| note_id        | int           | not null, FK          |
+| creator_id     | int           | not null              |
+| post_id        | int           | not null              |
 
+
+-----------------------------------------------------------
+# Following 
+| column name    | data type     | details               |
+|----------------|---------------|-----------------------|
+| id             | int.          | not null, primary key |
+|                |               |                       |
+|                |               |                       |
+|                |               |                       |
 
 -----------------------------------------------------------
