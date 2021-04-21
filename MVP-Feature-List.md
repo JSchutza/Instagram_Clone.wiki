@@ -10,19 +10,26 @@
 		• BONUS: user supplied avatars
 
 
-### Notebooks
-      • Users can create notebooks that hold a series of notes for them
-      • Users can delete unwanted or redundant notebooks 
-      • Users can update notebooks
-      • Users can view their created notebooks
-### Notes
-      • Users can create notes to help remind them of the things that they need to accomplish. 
-      • Users can delete unwanted or redundant notes
-      • Users can update their existing notes
-      • Users can view their created notes
+### Images
+      • Users can post images 
+      • Users can update posts
+      • Users can view their posts
+### Likes
+      • Users can like other users posts
+      • Users can unlike other users posts
+      • Users can view their liked posts
 
-### Tags
-      • Users can create 'labels' for their created notes or notes they plan to create.
-      • Users can delete their unwanted or redundant Tags
-      • Users can update their created Tags
-      • Users can view their created Tags
+### Comments
+      • Users can create comments on their own posts and other users posts
+      • Users can delete their comments from a post
+      • Users can view their comments on a post
+
+### Following 
+### Photo feed
+
+# BONUS
+---------------
+
+### direct messages 
+
+### hashtags
