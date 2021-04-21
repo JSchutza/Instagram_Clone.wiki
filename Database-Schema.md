@@ -18,10 +18,12 @@
 # Posts
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
-|                |               |                       |
-|                |               |                       |
-
-
+| id             | int           | not null, primary key |
+| caption        | varchar(100)  |                       |
+| url            | varchar       | not null              |
+|userId          |int            | not null, FK          |
+|createdAt       |datetime       | not null              |
+|updatedAt       |datetime       | not null              |
 -----------------------------------------------------------
 
 
@@ -29,8 +31,8 @@
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-|                |               |                       |
-|                |               |                       |
+| userId         |int            |not null, FK               |
+| postId         | int           |not null, FK               |
 |                |               |                       |
 
 -----------------------------------------------------------
@@ -40,17 +42,19 @@
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-| creator_id     | int           | not null              |
-| post_id        | int           | not null              |
-
+| userId         | int           | not null, FK              |
+| postId         | int           | not null, FK              |
+| body           |varchar(100)   | not null              |
+|createdAt       |datetime       | not null              |
+|updatedAt       |datetime       | not null              |
 
 -----------------------------------------------------------
 # Following 
 | column name    | data type     | details               |
 |----------------|---------------|-----------------------|
 | id             | int.          | not null, primary key |
-|                |               |                       |
-|                |               |                       |
+|followerId      |int            |not null, FK           |
+|followeeId      |int            |not null, FK           |
 |                |               |                       |
 
 -----------------------------------------------------------
