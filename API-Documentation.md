@@ -16,3 +16,5 @@
 `GET /api/users/`
    * used to show if a user is logged in or not. 
    * gives JSON if there is a user and empty JSON object if there is not a user
+
+# Posts
