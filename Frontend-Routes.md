@@ -7,8 +7,8 @@
 #User
 `/user/:id`
 
-#Picture
-`/picture/:id`
+#Post
+`/post/:id`
 
 #Search
 `/search`
