@@ -18,3 +18,23 @@
    * gives JSON if there is a user and empty JSON object if there is not a user
 
 # Posts
+`GET /api/post`
+`GET /api/post/:id`
+`GET /api/post/u/:userId`
+`POST /api/post`
+`PUT /api/post/:id`
+`DELETE /api/post/:id`
+
+# Comments
+`GET /api/post/:id/comments`
+`POST /api/post/:id/comments`
+`PUT /api/post/:id/comments/:id`
+`DELETE /api/post/:id/comments/:id`
+
+# Search
+`GET /api/search`
+
+# Likes
+`GET /api/post/:id/likes`
+`POST /api/post/:id/likes`
+`DELETE /api/post/:id/likes/:id`
