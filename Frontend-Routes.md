@@ -1,10 +1,17 @@
-# Login
-`/login`
+#Home
+`/`
 
+#Feed
+`/feed`
 
-# Signup 
-`/signup`
+#User
+`/user/:id`
 
+#Picture
+`/picture/:id`
 
+#Search
+`/search`
 
-
+#Browse
+`/browse`
