@@ -26,7 +26,6 @@
    * `DELETE /api/post/:id`
 
 # Comments
-   * `GET /api/post/:id/comments`
    * `POST /api/post/:id/comments`
    * `PUT /api/post/:id/comments/:id`
    * `DELETE /api/post/:id/comments/:id`
@@ -35,6 +34,5 @@
    * `GET /api/search`
 
 # Likes
-   * `GET /api/post/:id/likes`
    * `POST /api/post/:id/likes`
    * `DELETE /api/post/:id/likes/:id`
